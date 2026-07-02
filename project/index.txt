@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IoT Web3 Sensor</title>
+</head>
+<body>
+
+<h2>设备数据查询</h2>
+
+<input id="device" placeholder="输入设备ID">
+<button onclick="load()">查询</button>
+
+<pre id="out"></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.6.2/dist/ethers.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+pip install web3 pyserial hashlib
+{
+  "rpc": "https://sepolia.infura.io/v3/xxx",
+  "private_key": "你的私钥",
+  "contract": "0xYourContractAddress",
+  "device_id": "ESP32_001"
+}
